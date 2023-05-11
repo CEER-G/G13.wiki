@@ -152,26 +152,66 @@ What are the special features   are expected? | it should have a indicator to si
 
 </html>
 
-### 1.2 basic survey and requirments
+### 1.2 Basic survey and requirments
 |S.no| Observation from surveys| Requirements|
 |---|---------------------|------------------|
-|1.|weight of machine| it should be easy to carry and transportable|
-|2.| cost| machine should built within minimum budget|
-|3.| no of chalk to be dispensed| only one at a time|
-|4.| material to be used| material used to build ,must be non toxic and light weight|
-|5.|no of operations| the machine should work fine for at least 8 to 10 attempts|
+|1.|Weight of machine| It should be easy to carry and transportable|
+|2.| Cost| Machine should built within minimum budget|
+|3.| No of chalk to be dispensed| Only one at a time|
+|4.| Material to be used| Material used to build ,must be non toxic and light weight|
+|5.|No of operations| The machine should work fine for at least 8 to 10 attempts|
 
 ### 1.3 Identifying clients objectives
 
 |S.no| Objectives|
 |---|------------|
-|1| machine should be semiautomatic|
-|2| machine should be portable|
-|3| user friendly|
-|4| it should be safe|   
+|1| Machine should be semiautomatic|
+|2| Machine should be portable|
+|3| User friendly|
+|4| It should be safe|   
 
 ### Problem definition version 1.1:
 
-Design a semiautomatic chalk dispensing 
+Design a semiautomatic chalk dispensing machine , which is safe and it should be portable  and user friendly .
+
+### 1.4 Identify constraints
+
+|S.no| Constraints|
+|---|--------------|
+|1| Machine should be less weighted|
+|2|Dimension 1cubic ft|
+|3| Cost of machine should be within 3000 rupees|
+|4|Machine should dispensed only one chalk at a time|
+|5| At least 50 chalks should be stored in machine|
+|6| It must be made up non toxic material|
+|7|Machine should be durable for 8 to 10 uses|
+
+### Problem definition version 1.2:
+
+Design a semiautomatic chalk dispensing machine, which is safe , should be portable and user friendly. Machine must be not exceed the volume of 1 cubic feet , should be able to store 50 chalks (8cm) , budget to build should not exceed 3000rs , should dispense only one chalk at a time . It should be durable for 8 to 10 uses .
+
+### 1.5 Establish function
+
+|s.no| Function|
+|---|-----------|
+|1| Capture the chalk|
+|2| Handle the chalk |
+|3| Easy to refill with chalk|
+|4|Indicate that process has been completed to the user|
+|5|Sorting the chalks|
+|6| Loading the chalks|
+|7| Unloading the chalks|
+ ### Problem definition version 1.3:
+ 
+Design a semiautomatic chalk dispensing machine, which is safe , should be portable and user friendly. Machine must be not exceed the volume of 1 cubic feet , should be able to store 50 chalks (8cm) , budget to build should not exceed 3000rs , should dispense only one chalk at a time . It should be durable for 8 to 10 uses .Machine should indicate the user after chalk dispensing process is completed . And it should indicate the unavibility of chalks in the machine
+
+
+
+
+
+
+
+
+
 
 
