@@ -1,4 +1,6 @@
 # Need Statement:
+An institute wants a semiautomatic chalk dispensing machine because of increasing demand of chalks.
+### 1.1 Question and answer
 
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -147,4 +149,29 @@ What are the special features   are expected? | it should have a indicator to si
 
 </body>
 
+
 </html>
+
+### 1.2 basic survey and requirments
+|S.no| Observation from surveys| Requirements|
+|---|---------------------|------------------|
+|1.|weight of machine| it should be easy to carry and transportable|
+|2.| cost| machine should built within minimum budget|
+|3.| no of chalk to be dispensed| only one at a time|
+|4.| material to be used| material used to build ,must be non toxic and light weight|
+|5.|no of operations| the machine should work fine for at least 8 to 10 attempts|
+
+### 1.3 Identifying clients objectives
+
+|S.no| Objectives|
+|---|------------|
+|1| machine should be semiautomatic|
+|2| machine should be portable|
+|3| user friendly|
+|4| it should be safe|   
+
+### Problem definition version 1.1:
+
+Design a semiautomatic chalk dispensing 
+
+
