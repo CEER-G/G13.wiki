@@ -96,7 +96,7 @@ S.no | Functions from   User Perspective | Functions from   Designer perspective
 7 | it should store the   chalks properly | it should store 50   chalks
 
 ## 2.2 Function tree
-<img src="
+<img src=""
 
 </body>
 
