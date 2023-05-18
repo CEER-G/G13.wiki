@@ -97,8 +97,9 @@ S.no | Functions from   User Perspective | Functions from   Designer perspective
 
 ## 3.2 Function tree
 <img src="https://github.com/CEER-G/G13/blob/main/Screenshot%20(1).jpg" height=600px width=1300/>
+
 ## 3.3 Function Clustering
-<img src="
+<img src="https://github.com/CEER-G/G13/blob/main/Screenshot%20(2).jpg" height=600px width=1300/>
 
 </body>
 
