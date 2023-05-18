@@ -96,7 +96,7 @@ S.no | Functions from   User Perspective | Functions from   Designer perspective
 7 | it should store the   chalks properly | it should store 50   chalks
 
 ## 2.2 Function tree
-<img src=""
+<img src="https://github.com/CEER-G/G13/blob/main/Screenshot%20(1).jpg" height=600px width=1300/>
 
 </body>
 
