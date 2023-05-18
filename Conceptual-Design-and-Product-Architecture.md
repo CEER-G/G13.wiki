@@ -87,19 +87,30 @@ td
 
 S.no | Functions from   User Perspective | Functions from   Designer perspective
 -- | -- | --
-1 | easy to use | user friendly design
-2 | adjustable dispensing | dispensing chalk by   mechanism
-3 | sense the chalk | senses by IR sensor
-4 | it should work for 8   to 10 times | durability
-5 | special features | easy to refill with   chalk
-6 | indication | indication on LED
-7 | it should store the   chalks properly | it should store 50   chalks
+1 | Easy to use | User friendly design
+2 | Adjustable dispensing | Dispensing chalk by   mechanism
+3 | Sense the chalk | Senses by IR sensor
+4 | It should work for 8   to 10 times | Durability
+5 | Special features | Easy to refill with   chalk
+6 | Indication | Indication on LED
+7 | It should store the   chalks properly | It should store 50   chalks
 
 ## 3.2 Function tree
 <img src="https://github.com/CEER-G/G13/blob/main/Screenshot%20(1).jpg" height=600px width=1300/>
 
 ## 3.3 Function Clustering
 <img src="https://github.com/CEER-G/G13/blob/main/Screenshot%20(2).jpg" height=600px width=1300/>
+
+## 3.4 Subsystems Identified:
+
+|SL|Subsystem|
+|---|-----|
+|1|Capture unit|
+|2|Handling unit|
+|3|Sorting unit|
+|4|Interface unit|
+
+
 
 </body>
 
